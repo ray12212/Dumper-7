@@ -58,7 +58,7 @@ jobs:
       - name: Create GitHub Release
         uses: ncipollo/release-action@v1
         with:
-          artifacts: |
+          artifacts: | 
             release-artifacts/Dumper-7.dll
             release-artifacts/Dumper-7.pdb
           artifactErrorsFailBuild: true
