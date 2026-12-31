@@ -1,7 +1,7 @@
 name: Build And Upload Artifacts
 
 on:
- workflow_dispatch:
+ workflow_dispatch: 
   push: 
     branches:
       - main
